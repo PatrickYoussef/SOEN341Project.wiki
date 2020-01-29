@@ -1,0 +1,11 @@
+Welcome to the SOEN341Project wiki!
+
+scrum meetings
+
+--- 29-11-2020 ----------------------------
+Participants: Martin, Laurent 
+Time of meeting: 60min
+Location: Library
+Work: updating readme with project goals, despcription and core features
+setting up wiki page
+
