@@ -9,3 +9,8 @@ Location: Library
 Work: updating readme with project goals, despcription and core features
 setting up wiki page
 
+--- 29-11-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer
+Time of meeting: 40min
+Location: Library
+Work: plans on architectural design, stories and task division
