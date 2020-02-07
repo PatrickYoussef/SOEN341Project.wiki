@@ -20,3 +20,9 @@ Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
 Time of meeting: 60min
 Location: Library
 Work: plans stories and core features and distribute task
+
+--- 06-02-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 120min
+Location: Library
+Work: Presenting loging layout, installing visual studio and setting up git bash. Dividing up tasks (loging, account, backend,front end)
