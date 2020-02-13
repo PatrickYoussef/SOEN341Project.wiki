@@ -35,6 +35,6 @@ Work: Discussion on navigationBar layout, Login Page, sign up issue. Usage of ma
 
 --- 13-02-2020 ----------------------------
 Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
-Time of meeting: 60min
+Time of meeting: 90min
 Location: Library
 Work: Discussion on which CI to use (Jenkins vs Travis). Setup the CI environment. Work on core features and address issues faced by each team member.
