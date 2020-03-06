@@ -38,3 +38,21 @@ Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
 Time of meeting: 90min
 Location: Library
 Work: Discussion on which CI to use (Jenkins vs Travis). Setup the CI environment. Work on core features and address issues faced by each team member.
+
+--- 18-02-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 60min
+Location: Library
+Work: Discussion on Layout of the NewsFeed. Usage of streams and tokens.
+
+--- 24-02-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 120min
+Location: Library Grey Nuns
+Work: Discussion on connection of server and users to the database. Also, layout configuration of the frontend.
+
+--- 02-03-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 95min
+Location: Library Grey Nuns
+Work: Discussion on how to implement user tokens. Found solution regarding database connection at Concordia; Usage of vpn needed to connect to database
