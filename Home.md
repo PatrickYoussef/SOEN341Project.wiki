@@ -80,3 +80,15 @@ Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
 Time of meeting: 75min
 Location: Online using Skype
 Work: Discussed possibilities on how to use database to create personal and unique newsfeed for users. Also discussed removing navbar from login/signup to only give access to web app after logging in
+
+--- 01-04-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 60min
+Location: Online using Skype
+Work: Discussion on how to setup followers between users. Preparation of power point slides for the presentation of the project.
+
+--- 06-04-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 45min
+Location: Online using Skype
+Work: Discussion of remaining tasks to successfully complete Sprint 4 as well as issues being faced by the various members of the team.
