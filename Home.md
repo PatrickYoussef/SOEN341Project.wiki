@@ -56,3 +56,15 @@ Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
 Time of meeting: 95min
 Location: Library Grey Nuns
 Work: Discussion on how to implement user tokens. Found solution regarding database connection at Concordia; Usage of vpn needed to connect to database
+
+--- 02-15-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 55min
+Location: Online
+Work: Overview of what is left to be done. Discussed different approaches for the profile page and error handling for the login/signup pages
+
+--- 02-27-2020 ----------------------------
+Participants: Martin, Laurent , Patrick, Jennifer, Ayah, David
+Time of meeting: 75min
+Location: Online
+Work: Discussed possibilities on how to use database to create personal and unique newsfeed for users. Also discussed removing navbar from login/signup to only give access to web app after logging in
